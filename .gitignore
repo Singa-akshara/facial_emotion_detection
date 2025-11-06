@@ -1,0 +1,60 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Model checkpoints & weights
+models/**/checkpoint-*
+models/**/pytorch_model.bin
+models/**/tf_model.h5
+*.ckpt
+*.pth
+*.pt
+models/facial_emotion_vit/*.safetensors
+
+# Training results & logs
+runs/
+logs/
+wandb/
+events.out.tfevents.*
+
+# Dataset folders
+fer2013/
+test/
+train/
+
+# Webcam outputs
+*.jpg
+*.png
+*.mp4
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# IDE files
+.vscode/
+.idea/
+
+# Protobuf & converted files
+deploy.prototxt
+*.pb
+*.onnx
+
+# Requirements or build artifacts
+build/
+dist/
+*.egg-info/
+
+# Environment & Secrets
+*.env
+.secrets/
